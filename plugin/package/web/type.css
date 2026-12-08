@@ -1,0 +1,19 @@
+@font-face {
+  font-family: "Barlow Semi Condensed";
+  src: url("fonts/BarlowSemiCondensed-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Barlow Semi Condensed";
+  src: url("fonts/BarlowSemiCondensed-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-display: swap;
+}
+:root {
+  --effect-type: "Barlow Semi Condensed", "Segoe UI", sans-serif;
+  font-family: var(--effect-type);
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+}
+button, select, input, output { font-family: inherit; }

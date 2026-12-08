@@ -29,7 +29,7 @@ def main():
         ("splash.png", (1920, 1080), 122),
     ]:
         art = ImageOps.fit(source, size, method=Image.Resampling.LANCZOS)
-        font = ImageFont.truetype(str(Path(__file__).with_name("BarlowSemiCondensed-SemiBold.ttf")), point)
+        font = ImageFont.truetype(str(PACKAGE / "web/fonts/BarlowSemiCondensed-SemiBold.ttf"), point)
         draw = ImageDraw.Draw(art)
         x, y = size[0] // 16, size[1] // 2
         draw.line((x, y - point * .65, x + point * .6, y - point * .65), fill=ACCENT, width=5)

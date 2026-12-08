@@ -12,7 +12,7 @@
         --enclosure-edge: #36404a;
         --ink: #e8ecef;
         --muted: #8b96a0;
-        --accent: #2ec4b6;
+        --accent: #92DAC1;
         --accent-dim: #155a53;
         --accent-sweep: #1e8f84;
         --steel: #aeb6bd;
@@ -452,6 +452,16 @@
           min-height: 150px;
         }
       }
+      header {
+        min-height: 88px;
+        background:
+          linear-gradient(90deg, rgba(12,16,19,.87), rgba(12,16,19,.23) 60%, rgba(12,16,19,.72)),
+          url("room-art.webp") center 48% / cover;
+      }
+      header .wordmark { color: #fff4e2; letter-spacing: .045em; font-size: clamp(22px, 3vw, 32px); }
+      header .subtitle { color: #f4dfc7; }
+      header select { background-color: #182027; color: #fff4e2; }
+      @media (max-height: 380px) { header { min-height: 0; } }
     </style>
   </head>
   <body>

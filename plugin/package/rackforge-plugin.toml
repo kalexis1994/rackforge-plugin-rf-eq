@@ -3,7 +3,7 @@ id = "org.rackforge.rf-eq"
 name = "RF-EQ"
 short_name = "RF-EQ"
 vendor = "RackForge Community"
-version = "0.2.1"
+version = "0.2.2"
 description = "An eight-band parametric equaliser with high-pass and low-pass filters, shelves, four fully parametric peaks, output trim and bypass."
 kind = "effect"
 state_version = 2
@@ -35,8 +35,8 @@ minor = 9
 icon = "branding/icon.png"
 banner = "branding/banner.png"
 splash = "branding/splash.png"
-background_color = "#0E1216"
-accent_color = "#2EC4B6"
+background_color = "#142721"
+accent_color = "#92DAC1"
 
 [component]
 abi = "wasm-v1"
